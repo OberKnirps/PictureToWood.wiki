@@ -1,6 +1,47 @@
 ## 1. Preperations
->### a. Pick a target 
->### b.
+Before starting you need to chose the resources the program should work with. The project contains already some examples, so if you want to try it first you can skip this step and revisit it later.
+### Picking a target picture
+There are no limitations when picking a target picture, but there are some suggestions about which pictures usually result in a better recognizable image:
+* Faces (human or animal) or parts of them(e.g an eye) are in most cases better recognizable than other pictures
+* Pictures with fewer components are better in most cases so try to chose a cat before a gray background over a crowd of people or a patch of grass.
+* The program mostly cares about differences in brightness. Therefore a person with green clothes could merge with a red background. Most of these cases should be solved with the integrated histogram matching, but try to chose picture where the individual components differ in brightness.
+
+### Getting the (wood-)textures
+TL;DR:
+* Scann the material and get the DPI of it.
+* Mark unwanted parts of the image black.
+
+Why is the wood in the heading in parenthesis, you ask? While this project was focused on using wood, other materials like pictures, colored paper or newspaper can also result in an interesting collages. But whatever material you choose, you need to turn it into a digital image. For this, scanning it with a scanner should be your first choice. It gives you an evenly exposed image and can calculate the exact size of your wood by using the DPI and image size. For pieces that are to big for a regular scanner, cutting it into smaller pieces is probably the best choice. 
+Whatever method you choose, get the DPI of the picture, because it will be needed later.
+
+If your texture contains parts that you don't want in your end result, take an image editing tool of your choice and paint these parts black(Hex color 0x000000). Every thing in this color will be excluded from the search process.
+
 ## 2. Setup configuration
-## 3. Compile and build
+## 3. Compile and run
+### Requirements
+(Skip this step if you use the precompiled binary and head to)
+Compiling the project requires:
+* GCC / G++
+* CMAKE
+* Boost
+* OpenCV
+
+For installing it on Ubuntu you can use the following command in the terminal:
+
+    sudo apt update && sudo apt install \
+    build-essential \
+    cmake \
+    libboost-dev \
+    libopencv-dev \
+
+### Compiling
+To compile it with CMAKE, run these commands in the root directory of the project:
+
+    mkdir build
+    cd build
+    cmake ..
+    make
+
+### Running the program
+After compiling it (or you use the precompiled)
 ## 4. Print and production tips
