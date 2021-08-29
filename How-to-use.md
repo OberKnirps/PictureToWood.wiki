@@ -1,2 +1,2 @@
-1. Pick picture
-2. get textures
+# 1. Pick picture
+# 2. get textures
