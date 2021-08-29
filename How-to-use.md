@@ -55,11 +55,29 @@ or
 The config path is required for the program to run, the pattern path can also be defined in the config file. 
 ## 4. Print and production tips
 ### Adjust DPI
-OpenCV will save the cut masks always as a 96 DPI image, even if you set the DPI in the config file to a different value. The mask will be generated with the DPI you specified but you need to change the DPI value manualy. 
+OpenCV will save the cut masks always as a 96 DPI image, even if you set the DPI in the config file to a different value. The mask will be generated with the DPI you specified but you need to change the DPI value manually. 
 
-Example:
-*  
-### printing it in real size
+Example(with Paint.net):
+The cut mask resolution was set to 300 DPI in the config file.
+* Open  the image with Paint.net
+* Go to "Image->Resize" or press CTRL+R
+* Go to "Resolution" and set the unit to "pixel/inch"
+* Replace the number in the resolution field with 300
+* save the picture (not all file formats will support dpi)
+### Printing it in real size
+Your assembly map may be bigger than the maximum page size you can print. In this case you can use Paint to print your image over multiple pages:
+* Open the image in Paint
+* Go to "File->Print->Page Setup"
+* Under **Scaling**, select the Point **To 100%**
+* Click OK
+* Print the image from Paint, and make sure to select “All Pages”
 ### Applying the mask
-### Cut
-### Assemble
+If you have a hard time to align your cut mask on your wood, think about drilling little holes in 3 corners of the wood and paint them black in your scanned image. The black masks will also be printed on your cut mask, so you can align the printed marks with holes you drilled.
+
+If you want to apply the mask to the backside of your wood, set one of the flipping option in the config file on true. If you flip it make sure you flip your wood in the right way, flipping left-to-right(vertical) is different from flipping up-to-down(horizontal). If used holes for aligning you can use the to make sure your mask is in the right orientation after flipping.
+
+### Cutting
+While cutting make sure you are cutting away only the black border of each piece. Everything white on the inside of the border is part of your piece so try to cut nothimg from it. The line pointing from a corner to the inside of your is a orientation marker for assembling the pieces so leave this line out while cutting. 
+
+### Assembly
+For assembling the parts you can print out the assembly map, like described in **Printing it in real size**. The you can just put your pieces on the corresponding field of your map. Make sure the lines pointing to the inside of your piece match the line on the map to achieve the right rotation of your piece. 
