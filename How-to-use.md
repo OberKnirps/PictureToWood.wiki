@@ -19,7 +19,8 @@ If your texture contains parts that you don't want in your end result, take an i
 ## 2. Setup configuration
 ## 3. Compile and run
 ### Requirements
-(Skip this step if you use the precompiled binary and head to)
+(Skip this step if you use the already compiled binary and head to **Running the program**)
+
 Compiling the project requires:
 * GCC / G++
 * CMAKE
@@ -35,6 +36,8 @@ For installing it on Ubuntu you can use the following command in the terminal:
     libopencv-dev \
 
 ### Compiling
+(Skip this step if you use the already compiled binary and head to **Running the program**)
+
 To compile it with CMAKE, run these commands in the root directory of the project:
 
     mkdir build
@@ -43,5 +46,20 @@ To compile it with CMAKE, run these commands in the root directory of the projec
     make
 
 ### Running the program
-After compiling it (or you use the precompiled)
+After compiling it (or you use the compiled binary in the bin directory of the project) you can run the program with:
+
+    ./PictureToWood <config path> <pattern path>
+or
+
+    ./PictureToWood_x64 <config path> <pattern path>
+The config path is required for the program to run, the pattern path can also be defined in the config file. 
 ## 4. Print and production tips
+### Adjust DPI
+OpenCV will save the cut masks always as a 96 DPI image, even if you set the DPI in the config file to a different value. The mask will be generated with the DPI you specified but you need to change the DPI value manualy. 
+
+Example:
+*  
+### printing it in real size
+### Applying the mask
+### Cut
+### Assemble
