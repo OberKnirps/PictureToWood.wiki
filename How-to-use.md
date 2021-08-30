@@ -1,4 +1,4 @@
-## 1. Preperations
+## 1. Preparations
 Before starting you need to chose the resources the program should work with. The project contains already some examples, so if you want to try it first you can skip this step and revisit it later.
 ### Picking a target picture
 There are no limitations when picking a target picture, but there are some suggestions about which pictures usually result in a better recognizable image:
