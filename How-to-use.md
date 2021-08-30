@@ -48,10 +48,10 @@ To compile it with CMAKE, run these commands in the root directory of the projec
 ### Running the program
 After compiling it (or you use the compiled binary in the bin directory of the project) you can run the program with:
 
-    ./PictureToWood <config path> <pattern path>
+    ./PictureToWood [config path] [pattern path]
 or
 
-    ./PictureToWood_x64 <config path> <pattern path>
+    ./PictureToWood_x64 [config path] [pattern path]
 The config path is required for the program to run, the pattern path can also be defined in the config file. 
 ## 4. Print and production tips
 ### Adjust DPI
