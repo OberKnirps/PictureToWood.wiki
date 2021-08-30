@@ -80,4 +80,4 @@ If you want to apply the mask to the backside of your wood, set one of the flipp
 While cutting make sure you are cutting away only the black border of each piece. Everything white on the inside of the border is part of your piece so try to cut nothimg from it. The line pointing from a corner to the inside of your is a orientation marker for assembling the pieces so leave this line out while cutting. 
 
 ### Assembly
-For assembling the parts you can print out the assembly map, like described in **Printing it in real size**. The you can just put your pieces on the corresponding field of your map. Make sure the lines pointing to the inside of your piece match the line on the map to achieve the right rotation of your piece. 
+For assembling the parts you can print out the assembly map, like described in **Printing it in real size**. The you can just put your pieces on the corresponding field of your map. Make sure the lines pointing to the inside of your piece match the line on the map to achieve the right rotation of your piece.
