@@ -35,7 +35,7 @@ For installing it on Ubuntu you can use the following command in the terminal:
     libboost-dev \
     libopencv-dev \
 
-### Compiling
+### Compiling (on Ubuntu)
 (Skip this step if you use the already compiled binary and head to **Running the program**)
 
 To compile it with CMAKE, run these commands in the root directory of the project:
