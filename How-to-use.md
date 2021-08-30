@@ -77,7 +77,7 @@ If you have a hard time to align your cut mask on your wood, think about drillin
 If you want to apply the mask to the backside of your wood, set one of the flipping option in the config file on true. If you flip it make sure you flip your wood in the right way, flipping left-to-right(vertical) is different from flipping up-to-down(horizontal). If used holes for aligning you can use the to make sure your mask is in the right orientation after flipping.
 
 ### Cutting
-While cutting make sure you are cutting away only the black border of each piece. Everything white on the inside of the border is part of your piece so try to cut nothimg from it. The line pointing from a corner to the inside of your is a orientation marker for assembling the pieces so leave this line out while cutting. 
+While cutting make sure you are cutting away only the black border of each piece. Everything white on the inside of the border is part of your piece so try to cut nothing from it. The line pointing from a corner to the inside of your is an orientation marker for assembling the pieces so leave this line out while cutting.
 
 ### Assembly
-For assembling the parts you can print out the assembly map, like described in **Printing it in real size**. The you can just put your pieces on the corresponding field of your map. Make sure the lines pointing to the inside of your piece match the line on the map to achieve the right rotation of your piece.
+For assembling the parts you can print out the assembly map, like described in Printing it in real size. Then you can just put your pieces on the corresponding field of your map. Make sure the lines pointing to the inside of your piece match the line on the map to achieve the right rotation of your piece.
