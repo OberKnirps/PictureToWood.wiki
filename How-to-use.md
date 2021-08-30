@@ -8,7 +8,7 @@ There are no limitations when picking a target picture, but there are some sugge
 
 ### Getting the (wood-)textures
 TL;DR:
-* Scann the material and get the DPI of it.
+* Scan the material and get the DPI of it.
 * Mark unwanted parts of the image black.
 
 Why is the wood in the heading in parenthesis, you ask? While this project was focused on using wood, other materials like pictures, colored paper or newspaper can also result in an interesting collages. But whatever material you choose, you need to turn it into a digital image. For this, scanning it with a scanner should be your first choice. It gives you an evenly exposed image and can calculate the exact size of your wood by using the DPI and image size. For pieces that are to big for a regular scanner, cutting it into smaller pieces is probably the best choice. 
